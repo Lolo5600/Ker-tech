@@ -5,23 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="KerTech, réparation de smartphones et tablettes toutes marques. Diagnostic et devis gratuits."
+      content="Les conseils KerTech pour préserver votre téléphone et prolonger sa durée de vie."
     />
     <title>Conseils | KerTech</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Ton CSS actuel : il conserve le style de l'en-tête et du pied de page -->
     <link rel="stylesheet" href="css/style.css" />
+    <!-- Nouveau CSS réservé à la page Conseils -->
+    <link rel="stylesheet" href="css/conseils.css" />
   </head>
+
   <body>
     <header class="header">
       <div class="nav-wrap">
-        <a class="logo" href="index.html"
-          ><img src="assets/logo-kertech.png" alt="KerTech"
-        /></a>
+        <a class="logo" href="index.html">
+          <img src="assets/logo-kertech.png" alt="KerTech" />
+        </a>
+
         <button
           class="menu-toggle"
           aria-label="Ouvrir le menu"
@@ -29,12 +36,14 @@
         >
           <span></span><span></span><span></span>
         </button>
+
         <nav class="nav">
-          <a class="" href="index.html">Accueil</a
-          ><a class="active" href="conseils.html">Conseils</a
-          ><a class="" href="apropos.html">À propos</a
-          ><a class="" href="contact.html">Contact</a>
+          <a href="index.html">Accueil</a>
+          <a class="active" href="conseils.html">Conseils</a>
+          <a href="apropos.html">À propos</a>
+          <a href="contact.html">Contact</a>
         </nav>
+
         <a class="phone" href="tel:0600000000">
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -46,152 +55,147 @@
             stroke-width="2"
             stroke-linecap="round"
             stroke-linejoin="round"
+            aria-hidden="true"
           >
             <path
               d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"
             ></path>
           </svg>
-          &nbsp; 06 00 00 00 00</a
-        >
+          &nbsp; 06 00 00 00 00
+        </a>
       </div>
     </header>
-    <main>
-      <section class="page-intro container">
-        <label>CONSEILS</label>
-        <h1>
-          Pour ton
-          <span>télephone.<br class="desktop" /> </span>
-        </h1>
-        <p>Des conseils et astuces pour préserver la vie de votre smartphone</p>
-      </section>
-      <section class="container repair-page-grid">
-        <article class="repair-row">
-          <i>▯</i>
-          <div>
-            <h3>Écran cassé</h3>
-            <p>
-              Remplacement de la vitre et de la dalle LCD ou OLED, tactile testé
-              avant restitution.
-            </p>
-            
-          </div>
-        </article>
-        <article class="repair-row">
-          <i>ϟ</i>
-          <div>
-            <h3>Batterie</h3>
-            <p>
-              • La règle des 20-80 % : Maintenez la charge entre 20 % et 80 %
-              grâce à de petites recharges quotidiennes. Évitez de vider la
-              batterie à 0 % ou de la laisser branchée longtemps à 100 %.
-            </p>
-            
-          </div>
-        </article>
-        <article class="repair-row">
-          <i>♧</i>
-          <div>
-            <h3>Connecteur de charge</h3>
-            <p>
-              Nettoyage ou remplacement du port de charge quand le câble ne fait
-              plus contact.
-            </p>
-            
-          </div>
-        </article>
-        <article class="repair-row">
-          <i>◎</i>
-          <div>
-            <h3>Caméra</h3>
-            <p>
-              Photos floues, objectif fissuré ou caméra muette : diagnostic et
-              remplacement.
-            </p>
-            <a href="contact.html">Sur devis gratuit</a>
-          </div>
-        </article>
-        <article class="repair-row">
-          <i>♨</i>
-          <div>
-            <h3>Oxydation</h3>
-            <p>
-              Chute dans l'eau ? Démontage, nettoyage de la carte et tentative
-              de récupération.
-            </p>
-            <a href="contact.html">Sur devis gratuit</a>
-          </div>
-        </article>
-        <article class="repair-row">
-          <i>◖</i>
-          <div>
-            <h3>Son & micro</h3>
-            <p>
-              Haut-parleur, écouteur interne ou micro défaillant : on retrouve
-              le son.
-            </p>
-            <a href="contact.html">Sur devis gratuit</a>
-          </div>
-        </article>
-      </section>
-      <section class="container included">
-        <h2>Inclus avec chaque réparation</h2>
-        <div>
-          <span>✓ Diagnostic gratuit</span
-          ><span>✓ Devis avant intervention</span
-          ><span>✓ Pièces de qualité</span
-          ><span>✓ Tests complets après réparation</span
-          ><span>✓ Garantie pièces et main-d'œuvre</span
-          ><span>✓ Données préservées</span>
-        </div>
-      </section>
-      <section class="container cta">
-        <div>
-          <h2>Votre téléphone vous<br />lâche ?</h2>
+
+    <main class="advice-page">
+      <section class="advice-hero container">
+        <div class="advice-hero-content">
+          <span class="advice-label">CONSEILS</span>
+          <h1>Préservez votre<br /><span>téléphone</span></h1>
           <p>
-            Passez en boutique ou appelez-nous : diagnostic et devis gratuits,
-            sans engagement.
+            Quelques gestes simples pour prolonger la durée de vie<br class="desktop" />
+            de votre smartphone et éviter les pannes.
           </p>
-          <div class="actions">
-            <a class="btn dark" href="tel:0600000000">♧ &nbsp; 06 00 00 00 00</a
-            ><a class="btn ghost-light" href="contact.html"
-              >Nous trouver <b>→</b></a
-            >
-          </div>
+          <span class="advice-underline"></span>
         </div>
-        <div class="orbit"></div>
+
+        <div class="advice-hero-image">
+          <img
+            src="assets/telephone-conseils.jpg"
+            alt="Smartphone entouré d'un halo lumineux bleu"
+          />
+        </div>
+      </section>
+
+      <section class="advice-grid container" aria-label="Nos conseils pour préserver votre téléphone">
+        <article class="advice-card">
+          <div class="advice-icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M24 4 39 10v12c0 10-6.5 17-15 22C15.5 39 9 32 9 22V10L24 4Z" />
+              <path d="m17 23 5 5 10-11" />
+            </svg>
+          </div>
+          <h2>Utilisez une coque<br />et un verre trempé</h2>
+          <p>Protégez votre écran et votre<br />boîtier des chocs et des rayures.</p>
+        </article>
+
+        <article class="advice-card">
+          <div class="advice-icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="13" y="7" width="22" height="35" rx="4" />
+              <path d="M20 4h8M21 15h6M24 20l-4 8h5l-2 6 6-9h-5l2-5" />
+            </svg>
+          </div>
+          <h2>Évitez les décharges<br />complètes</h2>
+          <p>Gardez votre batterie entre<br />20 % et 80 %.</p>
+        </article>
+
+        <article class="advice-card">
+          <div class="advice-icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M27 8a7 7 0 0 0-7 7v14a10 10 0 1 0 14 0V15a7 7 0 0 0-7-7Z" />
+              <path d="M27 17v18M35 17h5M35 24h4" />
+            </svg>
+          </div>
+          <h2>Évitez la chaleur<br />et le froid extrêmes</h2>
+          <p>Ne laissez pas votre téléphone<br />en plein soleil ou au froid.</p>
+        </article>
+
+        <article class="advice-card">
+          <div class="advice-icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M24 5C19 14 12 21 12 29a12 12 0 0 0 24 0C36 21 29 14 24 5Z" />
+              <path d="M18 29a6 6 0 0 0 6 6" />
+            </svg>
+          </div>
+          <h2>Gardez-le au sec</h2>
+          <p>L’eau est l’un des plus grands<br />dangers pour votre téléphone.</p>
+        </article>
+
+        <article class="advice-card">
+          <div class="advice-icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path d="m28 5 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" />
+              <path d="m14 25 2.5 5.5L22 33l-5.5 2.5L14 41l-2.5-5.5L6 33l5.5-2.5L14 25Z" />
+              <path d="m34 29 2 4 4 2-4 2-2 4-2-4-4-2 4-2 2-4Z" />
+            </svg>
+          </div>
+          <h2>Mettez à jour<br />régulièrement</h2>
+          <p>Les mises à jour corrigent<br />des bugs et renforcent la sécurité.</p>
+        </article>
+
+        <article class="advice-card">
+          <div class="advice-icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path d="m29 7 12 7-17 27-8-5L29 7Z" />
+              <path d="m25 13 8 5M13 34l-5 8M18 31l-5-3" />
+            </svg>
+          </div>
+          <h2>Nettoyez-le en douceur</h2>
+          <p>Utilisez un chiffon microfibre<br />pour enlever la poussière.</p>
+        </article>
       </section>
     </main>
+
     <footer class="footer">
       <div class="container foot-grid">
         <div>
-          <a class="logo foot-logo" href="index.html"
-            ><img src="assets/logo-kertech.png" alt="KerTech"
-          /></a>
+          <a class="logo foot-logo" href="index.html">
+            <img src="assets/logo-kertech.png" alt="KerTech" />
+          </a>
           <p>Réparation de smartphones et tablettes,<br />toutes marques.</p>
         </div>
+
         <div>
           <h3>PAGES</h3>
-          <a href="index.html">Accueil</a><a href="conseils.html">Conseils</a
-          ><a href="apropos.html">À propos</a><a href="contact.html">Contact</a>
+          <a href="index.html">Accueil</a>
+          <a href="reparations.html">Réparations</a>
+          <a href="conseils.html">Conseils</a>
+          <a href="apropos.html">À propos</a>
+          <a href="contact.html">Contact</a>
         </div>
+
         <div>
           <h3>CONTACT</h3>
-          <a href="tel:0600000000">♧ &nbsp; 06 00 00 00 00</a
-          ><a href="mailto:contact@kertech.fr">✉ &nbsp; contact@kertech.fr</a
-          ><span>⌖ &nbsp; Adresse de la boutique, Ville</span>
+          <a href="tel:0600000000">♧ &nbsp; 06 00 00 00 00</a>
+          <a href="mailto:contact@kertech.fr">✉ &nbsp; contact@kertech.fr</a>
+          <span>⌖ &nbsp; Adresse de la boutique, Ville</span>
         </div>
+
         <div>
           <h3>◷ &nbsp; HORAIRES</h3>
           <div class="hours">
-            <span>Lundi – Vendredi</span><b>9h30 – 19h00</b><span>Samedi</span
-            ><b>10h00 – 18h00</b><span>Dimanche</span><b>Fermé</b>
+            <span>Lundi – Vendredi</span><b>9h30 – 19h00</b>
+            <span>Samedi</span><b>10h00 – 18h00</b>
+            <span>Dimanche</span><b>Fermé</b>
           </div>
         </div>
       </div>
+
       <div class="copyright">
         © <span id="year"></span> KerTech. Tous droits réservés.
       </div>
     </footer>
+
     <script src="js/script.js"></script>
   </body>
 </html>
