@@ -1173,3 +1173,45 @@ h1 span {
     min-height: 140px;
   }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.btn-info {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 12px;
+    padding: 8px 16px;
+
+    color: #19a5ff;
+    border: 1px solid #168ee5;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.btn-info:hover {
+    background: #168ee5;
+    color: white;
+    transform: translateY(-2px);
+}
