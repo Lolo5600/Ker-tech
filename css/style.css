@@ -737,6 +737,17 @@ h1 span {
 
 
 
+.image-conseil {
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+}
+
+
+
+
 @keyframes defilement {
   from {
     transform: translateX(0);
