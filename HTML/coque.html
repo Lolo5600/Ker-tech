@@ -1,0 +1,454 @@
+
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="description"
+    content="Découvrez comment protéger votre smartphone avec une coque et un film hydrogel." />
+
+  <title>Coque et film hydrogel | KerTech</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/style.css" />
+
+  <style>
+    /* PAGE PROTECTION */
+
+    .protection-page {
+      padding-bottom: 90px;
+    }
+
+    .protection-hero {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      align-items: center;
+      gap: 65px;
+      padding-top: 85px;
+      padding-bottom: 75px;
+    }
+
+    .protection-hero .tag {
+      color: #4893ff;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .protection-hero h1 {
+      font-size: clamp(36px, 5vw, 58px);
+      line-height: 1.12;
+      margin: 20px 0;
+      font-weight: 900;
+    }
+
+    .protection-hero h1 span {
+      color: #4893ff;
+    }
+
+    .protection-hero p {
+      color: #a7b2c1;
+      font-size: 16px;
+      line-height: 1.9;
+      max-width: 550px;
+    }
+
+    .protection-visual {
+      min-height: 390px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid #4893ff35;
+      border-radius: 24px;
+      background:
+        radial-gradient(circle at center, #1252a044, transparent 65%),
+        #0b1727;
+    }
+
+    .phone-illustration {
+      width: 170px;
+      height: 310px;
+      border: 7px solid #65758c;
+      border-radius: 32px;
+      background: linear-gradient(145deg, #1a304a, #07101e);
+      box-shadow: 0 0 55px #168cff45;
+      position: relative;
+      transform: rotate(-9deg);
+      z-index: 2;
+    }
+
+    .phone-illustration::before {
+      content: "";
+      position: absolute;
+      inset: 9px;
+      border: 1px solid #4893ff80;
+      border-radius: 23px;
+      background:
+        radial-gradient(circle at 50% 40%, #4893ff55, transparent 55%);
+    }
+
+    .phone-illustration::after {
+      content: "";
+      position: absolute;
+      top: 8px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 55px;
+      height: 8px;
+      background: #080e17;
+      border-radius: 20px;
+    }
+
+    .protection-shield {
+      position: absolute;
+      right: 12%;
+      top: 17%;
+      font-size: 75px;
+      color: #4893ff;
+      filter: drop-shadow(0 0 20px #4893ff);
+      z-index: 3;
+    }
+
+    .protection-section {
+      margin-top: 45px;
+    }
+
+    .protection-title {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .protection-title span {
+      color: #4893ff;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .protection-title h2 {
+      font-size: clamp(25px, 3vw, 36px);
+      margin-top: 12px;
+    }
+
+    .protection-title p {
+      color: #a7b2c1;
+      line-height: 1.7;
+    }
+
+    .protection-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .protection-card {
+      padding: 30px;
+      border: 1px solid #ffffff15;
+      border-radius: 18px;
+      background: #0b1727;
+      transition: 0.3s;
+    }
+
+    .protection-card:hover {
+      border-color: #4893ff;
+      transform: translateY(-4px);
+    }
+
+    .protection-icon {
+      font-size: 35px;
+      color: #4893ff;
+      margin-bottom: 18px;
+    }
+
+    .protection-card h3 {
+      font-size: 19px;
+      margin-bottom: 12px;
+    }
+
+    .protection-card p {
+      color: #a7b2c1;
+      line-height: 1.8;
+      font-size: 14px;
+    }
+
+    .protection-types {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .type-card {
+      padding: 25px;
+      background: #0b1727;
+      border: 1px solid #ffffff15;
+      border-radius: 18px;
+      text-align: center;
+    }
+
+    .type-card .type-icon {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .type-card h3 {
+      font-size: 17px;
+      margin-bottom: 10px;
+    }
+
+    .type-card p {
+      color: #a7b2c1;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .protection-tips {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .tip-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      padding: 20px;
+      background: #0b1727;
+      border: 1px solid #ffffff12;
+      border-radius: 14px;
+    }
+
+    .tip-check {
+      color: #4893ff;
+      font-size: 22px;
+      font-weight: 900;
+    }
+
+    .tip-item p {
+      color: #a7b2c1;
+      font-size: 14px;
+      line-height: 1.7;
+      margin-top: 5px;
+    }
+
+    .protection-advice {
+      margin-top: 65px;
+      padding: 35px;
+      border: 1px solid #4893ff65;
+      border-radius: 20px;
+      background: linear-gradient(110deg, #102b4b, #0b1727);
+      text-align: center;
+    }
+
+    .protection-advice h2 {
+      color: #4893ff;
+      margin-bottom: 15px;
+    }
+
+    .protection-advice p {
+      color: #d0d9e7;
+      line-height: 1.8;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: #4893ff;
+      text-decoration: none;
+      font-weight: 700;
+      margin-top: 25px;
+    }
+
+    .back-link:hover {
+      color: white;
+    }
+
+    @media (max-width: 800px) {
+      .protection-hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-top: 55px;
+      }
+
+      .protection-visual {
+        min-height: 320px;
+      }
+
+      .protection-types {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 550px) {
+      .protection-grid,
+      .protection-tips {
+        grid-template-columns: 1fr;
+      }
+
+      .protection-card,
+      .protection-advice {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- EN-TÊTE -->
+  <header class="header">
+    <div class="nav-wrap">
+
+      <a class="logo" href="index.html">
+        <img src="assets/logo-kertech.png" alt="KerTech" />
+      </a>
+
+      <button class="menu-toggle"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a class="active" href="conseils.html">Conseils</a>
+        <a href="apropos.html">À propos</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a class="phone" href="tel:0600000000">
+        06 00 00 00 00
+      </a>
+
+    </div>
+  </header>
+
+  <main class="protection-page">
+
+    <!-- PRESENTATION -->
+    <section class="container protection-hero">
+
+      <div>
+        <span class="tag">PROTECTION DU SMARTPHONE</span>
+
+        <h1>
+          Protégez votre téléphone
+          <span>au quotidien.</span>
+        </h1>
+
+        <p>
+          Une coque et un film hydrogel sont deux protections
+          complémentaires pour préserver votre smartphone.
+          Ils permettent de limiter les dégâts causés par
+          les chocs, les rayures et les petits accidents
+          du quotidien.
+        </p>
+
+        <a href="conseils.html" class="back-link">
+          ← Retour aux conseils
+        </a>
+      </div>
+
+      <div class="protection-visual">
+        <div class="phone-illustration"></div>
+        <div class="protection-shield">⬡</div>
+      </div>
+
+    </section>
+
+    <!-- POURQUOI PROTEGER -->
+    <section class="container protection-section">
+
+      <div class="protection-title">
+        <span>LES AVANTAGES</span>
+        <h2>Pourquoi protéger son téléphone ?</h2>
+        <p>Quelques bonnes raisons de protéger son appareil.</p>
+      </div>
+
+
+    <!-- CONSEIL KERTECH -->
+    <section class="container protection-advice">
+
+      <h2>Le conseil KerTech</h2>
+
+      <p>
+        Pour une protection plus complète, nous vous
+        recommandons d'associer une coque adaptée
+        à votre smartphone avec un film hydrogel.
+        Ces deux protections sont complémentaires
+        et contribuent à préserver votre appareil
+        au quotidien.
+      </p>
+
+      <a href="conseils.html" class="back-link">
+        ← Découvrir les autres conseils
+      </a>
+
+    </section>
+
+  </main>
+
+  <!-- PIED DE PAGE -->
+  <footer class="footer">
+    <div class="container foot-grid">
+
+      <div>
+        <a class="logo foot-logo" href="index.html">
+          <img src="assets/logo-kertech.png" alt="KerTech" />
+        </a>
+        <p>
+          Réparation de smartphones et tablettes,<br />
+          toutes marques.
+        </p>
+      </div>
+
+      <div>
+        <h3>PAGES</h3>
+        <a href="index.html">Accueil</a>
+        <a href="conseils.html">Conseils</a>
+        <a href="apropos.html">À propos</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div>
+        <h3>CONTACT</h3>
+        <a href="tel:0600000000">06 00 00 00 00</a>
+        <a href="mailto:contact@kertech.fr">
+          contact@kertech.fr
+        </a>
+        <span>Adresse de la boutique, Ville</span>
+      </div>
+
+      <div>
+        <h3>HORAIRES</h3>
+        <div class="hours">
+          <span>Lundi – Vendredi</span>
+          <b>9h30 – 19h00</b>
+          <span>Samedi</span>
+          <b>10h00 – 18h00</b>
+          <span>Dimanche</span>
+          <b>Fermé</b>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © <span id="year"></span> KerTech. Tous droits réservés.
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
