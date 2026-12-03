@@ -1,1 +1,408 @@
-testttt
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="description"
+    content="Découvrez comment protéger votre smartphone avec une coque et un film hydrogel." />
+
+  <title>Coque et film hydrogel | KerTech</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Quantico:wght@400;700&display=swap" rel="stylesheet">
+
+
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/style.css" />
+
+  <style>
+    /* PAGE PROTECTION */
+
+    .protection-page {
+      padding-bottom: 90px;
+    }
+
+    .protection-hero {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      align-items: center;
+      gap: 65px;
+      padding-top: 85px;
+      padding-bottom: 75px;
+    }
+
+    .protection-hero .tag {
+      color: #4893ff;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .protection-hero h1 {
+      font-size: clamp(36px, 5vw, 58px);
+      line-height: 1.12;
+      margin: 20px 0;
+      font-weight: 900;
+    }
+
+    .protection-hero h1 span {
+      color: #4893ff;
+    }
+
+    .protection-hero p {
+      color: #a7b2c1;
+      font-size: 16px;
+      line-height: 1.9;
+      max-width: 550px;
+    }
+
+    .protection-visual {
+      min-height: 390px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid #4893ff35;
+      border-radius: 24px;
+      background:
+        radial-gradient(circle at center, #1252a044, transparent 65%),
+        #0b1727;
+    }
+
+    .phone-illustration {
+      width: 170px;
+      height: 310px;
+      border: 7px solid #65758c;
+      border-radius: 32px;
+      background: linear-gradient(145deg, #1a304a, #07101e);
+      box-shadow: 0 0 55px #168cff45;
+      position: relative;
+      transform: rotate(-9deg);
+      z-index: 2;
+    }
+
+    .phone-illustration::before {
+      content: "";
+      position: absolute;
+      inset: 9px;
+      border: 1px solid #4893ff80;
+      border-radius: 23px;
+      background:
+        radial-gradient(circle at 50% 40%, #4893ff55, transparent 55%);
+    }
+
+    .phone-illustration::after {
+      content: "";
+      position: absolute;
+      top: 8px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 55px;
+      height: 8px;
+      background: #080e17;
+      border-radius: 20px;
+    }
+
+    .protection-shield {
+      position: absolute;
+      right: 12%;
+      top: 17%;
+      font-size: 75px;
+      color: #4893ff;
+      filter: drop-shadow(0 0 20px #4893ff);
+      z-index: 3;
+    }
+
+    .protection-section {
+      margin-top: 45px;
+    }
+
+    .protection-title {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .protection-title span {
+      color: #4893ff;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .protection-title h2 {
+      font-size: clamp(25px, 3vw, 36px);
+      margin-top: 12px;
+    }
+
+    .protection-title p {
+      color: #a7b2c1;
+      line-height: 1.7;
+    }
+
+    .protection-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .protection-card {
+      padding: 30px;
+      border: 1px solid #ffffff15;
+      border-radius: 18px;
+      background: #0b1727;
+      transition: 0.3s;
+    }
+
+    .protection-card:hover {
+      border-color: #4893ff;
+      transform: translateY(-4px);
+    }
+
+    .protection-icon {
+      font-size: 35px;
+      color: #4893ff;
+      margin-bottom: 18px;
+    }
+
+    .protection-card h3 {
+      font-size: 19px;
+      margin-bottom: 12px;
+    }
+
+    .protection-card p {
+      color: #a7b2c1;
+      line-height: 1.8;
+      font-size: 14px;
+    }
+
+    .protection-types {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .type-card {
+      padding: 25px;
+      background: #0b1727;
+      border: 1px solid #ffffff15;
+      border-radius: 18px;
+      text-align: center;
+    }
+
+    .type-card .type-icon {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .type-card h3 {
+      font-size: 17px;
+      margin-bottom: 10px;
+    }
+
+    .type-card p {
+      color: #a7b2c1;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .protection-tips {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .tip-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      padding: 20px;
+      background: #0b1727;
+      border: 1px solid #ffffff12;
+      border-radius: 14px;
+    }
+
+    .tip-check {
+      color: #4893ff;
+      font-size: 22px;
+      font-weight: 900;
+    }
+
+    .tip-item p {
+      color: #a7b2c1;
+      font-size: 14px;
+      line-height: 1.7;
+      margin-top: 5px;
+    }
+
+    .protection-advice {
+      margin-top: 65px;
+      padding: 35px;
+      border: 1px solid #4893ff65;
+      border-radius: 20px;
+      background: linear-gradient(110deg, #102b4b, #0b1727);
+      text-align: center;
+    }
+
+    .protection-advice h2 {
+      color: #4893ff;
+      margin-bottom: 15px;
+    }
+
+    .protection-advice p {
+      color: #d0d9e7;
+      line-height: 1.8;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: #4893ff;
+      text-decoration: none;
+      font-weight: 700;
+      margin-top: 25px;
+    }
+
+    .back-link:hover {
+      color: white;
+    }
+
+    @media (max-width: 800px) {
+      .protection-hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-top: 55px;
+      }
+
+      .protection-visual {
+        min-height: 320px;
+      }
+
+      .protection-types {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 550px) {
+      .protection-grid,
+      .protection-tips {
+        grid-template-columns: 1fr;
+      }
+
+      .protection-card,
+      .protection-advice {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- EN-TÊTE -->
+<header class="header header-conseils">
+  <div class="nav-wrap nav-wrap-conseils">
+
+    <span class="phone phone-conseils">
+  Conseils
+</span>
+
+  </div>
+</header>
+
+  <main class="protection-page">
+
+  
+<section class="container protection-hero">
+
+  <!-- Partie gauche : texte -->
+  <div class="protection-content">
+
+    <span class="tag">PROTECTION DU SMARTPHONE</span>
+
+    <h1>
+      Protégez votre téléphone
+      <span>au quotidien.</span>
+    </h1>
+
+    <p>
+Voici quelques astuces pour préserver la batterie de votre smartphone.
+    Des gestes simples qui vous feront économiser quelques dizaines d'euros
+    </p>
+
+    <a href="../conseils.html" class="back-link">
+      ← Retour aux conseils
+    </a>
+
+  </div>
+
+  <!-- Partie droite : image -->
+  <div class="protection-visual">
+
+    <img
+      src="../assets/SmartphoneChargeur.png"
+      alt="Téléphone protégé par un verre trempé"
+      class="protection-image"
+    >
+
+  </div>
+
+</section>
+
+
+
+    <!-- POURQUOI PROTEGER -->
+    <section class="container protection-section">
+
+      <div class="protection-title">
+        <span>ATTENTION</span>
+        <h2>Chaque geste compte</h2>
+      </div>
+
+
+    <!-- CONSEIL KERTECH -->
+    <section class="container protection-advice">
+      <h2>Quand faut-il recharger son téléphone ?</h2>
+      <p>Si vous ne deviez retenir qu’une seule et unique chose, c’est qu’il ne faut pas attendre de tomber à 20 % de batterie ou moins avant de recharger son téléphone. Il est aussi déconseillé de brancher l’appareil quand il lui reste encore plus de 80 % d’énergie.</p>
+  
+<br>
+<br>
+    <h2>Quel chargeur utilisé ?</h2>
+  <p>Privilégiez un chargeur officiel ou de marque reconnue, compatible avec votre téléphone, comme Ugreen ou Anker. Il garantit une recharge adaptée et préserve la durée de vie de votre batterie. Les chargeurs bon marché et non certifiés peuvent entraîner une mauvaise communication avec votre appareil.</p>
+  <br>
+  <br>
+      <h2>Chargé la nuit, c'est dangereux ?</h2>
+<p>Oui, car il engendre l'usure prématurée de la batterie : Une fois les 100 % atteints, le chargeur continue d'envoyer de petits pics de tension répétés afin de maintenir la jauge au maximum. Ce maintien prolongé sous haute tension dégrade progressivement les composants chimiques de l'appareil</p>
+
+  
+  
+  
+    </section>
+
+     
+
+
+
+  </main>
+     <div class="footer-bottom">
+        <p>© 2026 KerTech. Tous droits réservés.</p>
+        <a href="sources.html" class="btn-sources">Sources</a>
+      </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
