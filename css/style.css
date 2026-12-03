@@ -791,6 +791,13 @@ h1 span {
   object-position: center;
 }
 
+.protection-visual {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-left: auto;
+}
+
 @media (max-width: 1400px) {
   .hero-inner > p {
     text-shadow: 2px 2px 8px #f4f7fc;
