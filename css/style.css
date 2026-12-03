@@ -740,6 +740,58 @@ h1 span {
   margin: 20px auto;
 }
 
+
+
+
+
+
+.footer p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer-sources {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-sources:hover {
+    color: #4893ff;
+}
+
+.footer-separator {
+    opacity: 0.5;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 @keyframes defilement {
   from {
     transform: translateX(0);
