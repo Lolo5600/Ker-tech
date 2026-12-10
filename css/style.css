@@ -1670,3 +1670,26 @@ body {
   width: 100%;
   min-width: 0;
 }
+
+
+/* Navigation tactile sur mobile */
+.gallery-viewport {
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x pan-y;
+  overscroll-behavior-x: contain;
+}
+
+/* Pas de défilement automatique à la souris sur mobile */
+@media (hover: none) and (pointer: coarse) {
+  .gallery-viewport {
+    scroll-behavior: auto;
+  }
+
+  .gallery-track figure:hover {
+    transform: none;
+  }
+
+  .gallery-track figure:hover img {
+    transform: none;
+  }
+}
