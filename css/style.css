@@ -670,8 +670,6 @@ h1 span {
   white-space: nowrap;
 }
 
-
-
 .header-conseils {
   height: 100px;
   padding: 0;
@@ -1516,20 +1514,6 @@ body {
   }
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* =================================
    GALERIE KERTECH
 ================================= */
@@ -1621,15 +1605,11 @@ body {
   padding: 18px 12px;
   color: white;
   font-size: 13px;
-  background: linear-gradient(
-    transparent,
-    rgba(0, 0, 0, 0.85)
-  );
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
 }
 
 /* TÉLÉPHONE */
 @media (max-width: 600px) {
-
   .home-work-gallery h2 {
     margin-bottom: 20px;
   }
@@ -1637,10 +1617,7 @@ body {
   .gallery-track {
     gap: 12px;
   }
-
 }
-
-
 
 /* CORRECTION GALERIE SUR PC */
 
@@ -1653,8 +1630,6 @@ body {
   width: 100%;
   min-width: 0;
 }
-
-
 
 /* Galerie : conteneur indépendant */
 
@@ -1671,7 +1646,6 @@ body {
   min-width: 0;
 }
 
-
 /* Navigation tactile sur mobile */
 .gallery-viewport {
   -webkit-overflow-scrolling: touch;
@@ -1682,9 +1656,11 @@ body {
 /* Pas de défilement automatique à la souris sur mobile */
 @media (hover: none) and (pointer: coarse) {
   .gallery-viewport {
-    scroll-behavior: auto;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    touch-action: auto;
   }
-
   .gallery-track figure:hover {
     transform: none;
   }

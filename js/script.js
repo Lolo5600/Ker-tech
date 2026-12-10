@@ -4,41 +4,74 @@ const toggle=document.querySelector(".menu-toggle");const nav=document.querySele
 
 
 
-
 const gallery = document.querySelector(".gallery-viewport");
 
-if (gallery) {
-  let animation;
+// Activation uniquement sur ordinateur avec une vraie souris
+const isDesktop = window.matchMedia(
+  "(hover: hover) and (pointer: fine)"
+).matches;
 
-  gallery.addEventListener("mousemove", (event) => {
-    const rect = gallery.getBoundingClientRect();
-    const position = event.clientX - rect.left;
-    const edgeSize = 90;
+if (gallery && isDesktop) {
 
-    cancelAnimationFrame(animation);
+  let direction = 0;
+  let animation = null;
 
-    let direction = 0;
+  const edgeSize = 90;
+  const speed = 5;
 
-    if (position > rect.width - edgeSize) {
-      direction = 1;
-    } else if (position < edgeSize) {
-      direction = -1;
+  function scrollGallery() {
+    if (direction === 0) {
+      animation = null;
+      return;
     }
 
-    function scrollGallery() {
-      if (direction === 0) return;
+    gallery.scrollLeft += direction * speed;
+    animation = requestAnimationFrame(scrollGallery);
+  }
 
-      gallery.scrollLeft += direction * 5;
+  gallery.addEventListener("pointermove", (event) => {
 
+    if (event.pointerType !== "mouse") return;
+
+    const rect = gallery.getBoundingClientRect();
+    const position = event.clientX - rect.left;
+
+    let newDirection = 0;
+
+    if (position > rect.width - edgeSize) {
+      newDirection = 1;
+    } 
+    else if (position < edgeSize) {
+      newDirection = -1;
+    }
+
+    direction = newDirection;
+
+    if (direction !== 0 && animation === null) {
       animation = requestAnimationFrame(scrollGallery);
     }
 
-    if (direction !== 0) {
-      scrollGallery();
+    if (direction === 0 && animation !== null) {
+      cancelAnimationFrame(animation);
+      animation = null;
     }
   });
 
-  gallery.addEventListener("mouseleave", () => {
-    cancelAnimationFrame(animation);
+  gallery.addEventListener("pointerleave", () => {
+    direction = 0;
+
+    if (animation !== null) {
+      cancelAnimationFrame(animation);
+      animation = null;
+    }
+  });
+
+  window.addEventListener("blur", () => {
+    direction = 0;
+
+    if (animation !== null) {
+      cancelAnimationFrame(animation);
+      animation = null;
+    }
   });
 }
