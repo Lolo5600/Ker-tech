@@ -670,38 +670,7 @@ h1 span {
   white-space: nowrap;
 }
 
-.home-work-gallery {
-  display: grid;
 
-  /* Deux colonnes */
-  grid-template-columns: 1.4fr 1fr;
-
-  /* Deux lignes identiques */
-  grid-template-rows: repeat(2, 250px);
-
-  gap: 15px;
-}
-
-/* Grande photo à gauche */
-.home-work-main {
-  grid-row: span 2;
-}
-
-/* Conteneur des photos */
-.home-work-gallery figure {
-  position: relative;
-  margin: 0;
-  overflow: hidden;
-  border-radius: 15px;
-}
-
-/* Images */
-.home-work-gallery img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
 
 .header-conseils {
   height: 100px;
@@ -1545,4 +1514,159 @@ body {
     padding: 5px 10px;
     font-size: 12px;
   }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =================================
+   GALERIE KERTECH
+================================= */
+
+.home-work-gallery {
+  width: 100%;
+  min-width: 0;
+}
+
+.home-work-gallery h2 {
+  margin-bottom: 30px;
+}
+
+/* Conteneur */
+.gallery-carousel {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+/* Fenêtre du carrousel */
+.gallery-viewport {
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  scroll-behavior: auto;
+  overscroll-behavior-x: contain;
+  cursor: grab;
+}
+
+.gallery-viewport:active {
+  cursor: grabbing;
+}
+
+.gallery-viewport::-webkit-scrollbar {
+  display: none;
+}
+
+/* Ligne des photos */
+.gallery-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: clamp(180px, 22vw, 300px);
+  gap: 20px;
+  width: max-content;
+  padding: 8px 4px;
+}
+
+/* Cartes */
+.gallery-track figure {
+  position: relative;
+  min-width: 0;
+  width: 100%;
+  aspect-ratio: 3 / 5;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 17px;
+  transition: transform 0.3s ease;
+}
+
+/* Images */
+.gallery-track img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+/* Agrandissement au survol */
+.gallery-track figure:hover {
+  transform: scale(1.035);
+  z-index: 2;
+}
+
+.gallery-track figure:hover img {
+  transform: scale(1.04);
+}
+
+/* Légendes */
+.gallery-track figcaption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 18px 12px;
+  color: white;
+  font-size: 13px;
+  background: linear-gradient(
+    transparent,
+    rgba(0, 0, 0, 0.85)
+  );
+}
+
+/* TÉLÉPHONE */
+@media (max-width: 600px) {
+
+  .home-work-gallery h2 {
+    margin-bottom: 20px;
+  }
+
+  .gallery-track {
+    gap: 12px;
+  }
+
+}
+
+
+
+/* CORRECTION GALERIE SUR PC */
+
+.process:has(> .home-work-gallery) {
+  display: block;
+  min-width: 0;
+}
+
+.process:has(> .home-work-gallery) .home-work-gallery {
+  width: 100%;
+  min-width: 0;
+}
+
+
+
+/* Galerie : conteneur indépendant */
+
+.gallery-section {
+  display: block;
+  width: min(88%, 1520px);
+  margin-left: auto;
+  margin-right: auto;
+  min-width: 0;
+}
+
+.gallery-section .home-work-gallery {
+  width: 100%;
+  min-width: 0;
 }
