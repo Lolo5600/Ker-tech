@@ -19,6 +19,11 @@ a {
   width: min(88%, 1520px);
   margin: auto;
 }
+
+/* =====================================================
+   2. EN-TÊTE – HEADER, LOGO ET NAVIGATION
+===================================================== */
+
 .header {
   height: 97px;
   position: sticky;
@@ -77,6 +82,11 @@ a {
   background: none;
   border: 0;
 }
+
+/* =====================================================
+   3. PAGE ACCUEIL – BANNIÈRE PRINCIPALE
+===================================================== */
+
 .hero {
   height: min(790px, calc(100vh - 97px));
   min-height: 650px;
@@ -186,6 +196,11 @@ h1 span {
   background: #ffffff0b;
   border: 1px solid #ffffff20;
 }
+
+/* =====================================================
+   4. PAGE ACCUEIL – ÉLÉMENTS DE CONFIANCE
+===================================================== */
+
 .trust {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -221,6 +236,11 @@ h1 span {
   margin: 0;
   font-size: 16px;
 }
+
+/* =====================================================
+   5. PAGE ACCUEIL – SERVICES ET SECTIONS
+===================================================== */
+
 .section {
   padding-top: 120px;
   padding-bottom: 80px;
@@ -282,6 +302,11 @@ h1 span {
   font-size: 22px;
   margin-bottom: 12px;
 }
+
+/* =====================================================
+   6. PAGE ACCUEIL – MARQUES ET DÉFILEMENT
+===================================================== */
+
 .brand-band {
   border-top: 1px solid #263142;
   border-bottom: 1px solid #263142;
@@ -302,6 +327,11 @@ h1 span {
 .brands b {
   font-size: 23px;
 }
+
+/* =====================================================
+   7. PAGE ACCUEIL – PROCESSUS DE RÉPARATION
+===================================================== */
+
 .process {
   display: grid;
   grid-template-columns: 0.9fr 1.3fr;
@@ -339,6 +369,11 @@ h1 span {
 .steps h3 {
   font-size: 21px;
 }
+
+/* =====================================================
+   8. BLOC D'APPEL À L'ACTION
+===================================================== */
+
 .cta {
   position: relative;
   overflow: hidden;
@@ -383,6 +418,11 @@ h1 span {
   right: -110px;
   top: -170px;
 }
+
+/* =====================================================
+   9. FOOTER – STRUCTURE ET CONTENU
+===================================================== */
+
 .footer {
   border-top: 1px solid #263142;
   background: #0d1725;
@@ -432,7 +472,9 @@ h1 span {
   color: #77889d;
   font-size: 13px;
 }
-/* Pages internes */
+
+/* Pages internes STYLES COMMUNS */
+
 .page-intro {
   padding-top: 105px;
   padding-bottom: 75px;
@@ -448,6 +490,11 @@ h1 span {
   max-width: 650px;
   margin-bottom: 0;
 }
+
+/* =====================================================
+   11. PAGE RÉPARATION – LISTE DES PRESTATIONS
+===================================================== */
+
 .repair-page-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -490,8 +537,13 @@ h1 span {
   font-size: 14px;
   font-weight: 600;
 }
+
+/* =====================================================
+   12. PAGE RÉPARATION – ÉLÉMENTS INCLUS
+===================================================== */
+
 .included {
-  background: #0e1827;
+  background: #0488d8;
   border: 1px solid #263447;
   border-radius: 28px;
   padding: 32px;
@@ -505,11 +557,16 @@ h1 span {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 18px;
-  font-size: 15px;
+  font-size: 18px;
 }
 .included span first-letter {
   color: #329fff;
 }
+
+/* =====================================================
+   13. PAGE À PROPOS
+===================================================== */
+
 .about-hero {
   padding-top: 110px;
   padding-bottom: 65px;
@@ -558,6 +615,11 @@ h1 span {
 .values p {
   font-size: 14px;
 }
+
+/* =====================================================
+   14. PAGE CONTACT
+===================================================== */
+
 .contact-page {
   padding-top: 105px;
   padding-bottom: 70px;
@@ -639,6 +701,10 @@ h1 span {
   padding: 13px 20px;
 }
 
+/* =====================================================
+   15. DÉFILEMENT DES MARQUES
+===================================================== */
+
 .marquee {
   width: 100%;
   overflow: hidden;
@@ -669,6 +735,10 @@ h1 span {
   letter-spacing: -0.01em;
   white-space: nowrap;
 }
+
+/* =====================================================
+   16. PAGE CONSEILS – EN-TÊTE ET IMAGES
+===================================================== */
 
 .header-conseils {
   height: 100px;
@@ -738,6 +808,10 @@ h1 span {
   }
 }
 
+/* =====================================================
+   17. PAGE CONSEILS – COMPARATIFS ET VISUELS
+===================================================== */
+
 .comparison-container {
   display: flex;
   flex-direction: column;
@@ -785,6 +859,10 @@ h1 span {
   align-items: center;
   margin-left: auto;
 }
+
+/* =====================================================
+   18. RESPONSIVE – AJUSTEMENTS GRANDS ÉCRANS
+===================================================== */
 
 @media (max-width: 1400px) {
   .hero-inner > p {
@@ -994,6 +1072,9 @@ h1 span {
   color: #4893ff;
   width: 64px;
 }
+/* =====================================================
+   19. PAGE CONSEILS – CARTES ET MISE EN PAGE
+===================================================== */
 
 /* =====================================================
    PAGE CONSEILS – KerTech
@@ -1247,6 +1328,10 @@ h1 span {
   }
 }
 
+/* =====================================================
+   20. PAGE CONSEILS – BOUTON D'INFORMATION
+===================================================== */
+
 .btn-info {
   display: inline-flex;
   align-items: center;
@@ -1350,6 +1435,10 @@ h1 span {
 
 /* Bouton retour */
 
+/* =====================================================
+   22. PAGE PROTECTION – EN-TÊTE
+===================================================== */
+
 .protection-header {
   display: flex;
   align-items: center;
@@ -1377,6 +1466,10 @@ h1 span {
 }
 
 /* Footer en bas de page */
+
+/* =====================================================
+   23. FOOTER – POSITIONNEMENT ET BOUTON SOURCES
+===================================================== */
 
 body {
   min-height: 100vh;
@@ -1426,6 +1519,9 @@ body {
   color: white;
   transform: translateY(-2px);
 }
+/* =====================================================
+   24. RESPONSIVE – FOOTER SUR MOBILE
+===================================================== */
 
 /* =================================
    FOOTER - MOBILE OPTIMISÉ
@@ -1618,6 +1714,10 @@ body {
     gap: 12px;
   }
 }
+
+/* =====================================================
+   25. GALERIE – AJUSTEMENTS ET NAVIGATION TACTILE
+===================================================== */
 
 /* CORRECTION GALERIE SUR PC */
 
